@@ -181,3 +181,9 @@ tests/              → Pytest tests
 - **Calendar**: `gpro_calendar.json`, `next_season_calendar.json`
 - **Notification History**: In-memory `notify_history`, 30-day retention
 - **Timezone Data**: Geoapify, stored in `timezone-info.json`
+
+## Deploy safety
+
+Deploy only this repository with `./deploy.sh`. Never run `ssh deploy-*`, never
+use another project's deploy key, and never deploy another project. If a task
+seems to require another project, stop and ask the user.
