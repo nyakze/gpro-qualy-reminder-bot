@@ -187,3 +187,7 @@ tests/              → Pytest tests
 Deploy only this repository with `./deploy.sh`. Never run `ssh deploy-*`, never
 use another project's deploy key, and never deploy another project. If a task
 seems to require another project, stop and ask the user.
+
+After `./deploy.sh`, read its output; it ends with `STATUS=OK` or
+`STATUS=FAILED`. If you need more verification, run `./status.sh`. Never try
+to get a shell on the target and never use keys from another project.
