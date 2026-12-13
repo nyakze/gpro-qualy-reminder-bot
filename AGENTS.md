@@ -5,6 +5,8 @@
 Deploy and status are run by the user through the root-owned wrappers on
 the host. Do not run them from this project checkout. GitHub access from
 this checkout is fetch-only; ask the user to push changes.
+Guidance for agentic coding agents working in this repository.
+
 ## Project Overview
 
 GPRO Telegram bot for automatic qualification deadline notifications. Built with Aiogram 3.x, supports 12-language UI and 31 GPRO link languages.
